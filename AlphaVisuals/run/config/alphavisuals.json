@@ -1,0 +1,323 @@
+{
+  "modules": {
+    "TargetArray": {
+      "enabled": true,
+      "bind": -1,
+      "settings": {
+        "Режим": "Кольцо",
+        "Цвет": {
+          "argb": -757066,
+          "rainbow": true
+        },
+        "Размер": 1.0,
+        "Скорость": 1.0,
+        "Только игроки": false
+      }
+    },
+    "AnimationHit": {
+      "enabled": true,
+      "bind": -1,
+      "settings": {
+        "Режим": "Spin",
+        "Позиция X": 0.0,
+        "Позиция Y": 0.6000000000000001,
+        "Позиция Z": -0.15000000000000002,
+        "Размер": 0.5,
+        "Скорость удара": 1.0
+      }
+    },
+    "BlockOverlay": {
+      "enabled": true,
+      "bind": -1,
+      "settings": {
+        "Цвет": {
+          "argb": -757066,
+          "rainbow": true
+        },
+        "Режим": "Заливка + Контур",
+        "Прозрачность": 0.35000000000000003
+      }
+    },
+    "China Hat": {
+      "enabled": true,
+      "bind": -1,
+      "settings": {
+        "Цвет": {
+          "argb": -757066,
+          "rainbow": false
+        },
+        "Высота": 0.24,
+        "Радиус": 0.6000000000000001,
+        "От первого лица": false
+      }
+    },
+    "Jump Circles": {
+      "enabled": true,
+      "bind": -1,
+      "settings": {
+        "Режим": "Волна",
+        "Цвет": {
+          "argb": -757066,
+          "rainbow": false
+        },
+        "Радиус": 2.5,
+        "Скорость": 2.0
+      }
+    },
+    "Custom Fog": {
+      "enabled": true,
+      "bind": -1,
+      "settings": {
+        "Цвет": {
+          "argb": -757066,
+          "rainbow": false
+        },
+        "Дальность": 140.0
+      }
+    },
+    "Fullbright": {
+      "enabled": true,
+      "bind": -1,
+      "settings": {}
+    },
+    "Zoom": {
+      "enabled": false,
+      "bind": -1,
+      "settings": {
+        "Множитель": 2.5,
+        "Плавность": 0.6,
+        "Режим": "Удерживать"
+      }
+    },
+    "Lightning": {
+      "enabled": true,
+      "bind": -1,
+      "settings": {
+        "Цвет": {
+          "argb": -13058568,
+          "rainbow": false
+        },
+        "Случайные в мире": true,
+        "Молния при убийстве": false,
+        "Частота (сек)": 0.5,
+        "Разветвления": 7.0,
+        "Звук грома": true
+      }
+    },
+    "TargetHUD": {
+      "enabled": true,
+      "bind": -1,
+      "settings": {
+        "Только игроки": false,
+        "Время показа": 3.5
+      }
+    },
+    "Watermark": {
+      "enabled": true,
+      "bind": -1,
+      "settings": {
+        "Показывать FPS": false,
+        "Показывать ник": false,
+        "Масштаб": 1.0
+      }
+    },
+    "Coordinates": {
+      "enabled": true,
+      "bind": -1,
+      "settings": {
+        "Показывать направление": true
+      }
+    },
+    "Keystrokes": {
+      "enabled": false,
+      "bind": -1,
+      "settings": {
+        "Показывать Space": true
+      }
+    },
+    "Armor": {
+      "enabled": true,
+      "bind": -1,
+      "settings": {
+        "Вид": "Горизонтально",
+        "Показывать руки": false
+      }
+    },
+    "Potions": {
+      "enabled": true,
+      "bind": -1,
+      "settings": {
+        "Показывать иконки": true
+      }
+    },
+    "StaffList": {
+      "enabled": true,
+      "bind": -1,
+      "settings": {
+        "Тестовый режим": false
+      }
+    },
+    "Music": {
+      "enabled": true,
+      "bind": -1,
+      "settings": {
+        "Показывать слова": true,
+        "Скрывать без музыки": true
+      }
+    },
+    "AutoSwap": {
+      "enabled": false,
+      "bind": -1,
+      "settings": {
+        "Клавиша смены": 70,
+        "Предмет 1": "minecraft:totem_of_undying",
+        "Предмет 2": "minecraft:shield",
+        "Куда": "Левая рука"
+      }
+    },
+    "AutoLeave": {
+      "enabled": false,
+      "bind": -1,
+      "settings": {
+        "Клавиша выхода": -1,
+        "Команда": "/spawn",
+        "Выключать после": false
+      }
+    },
+    "GPS": {
+      "enabled": false,
+      "bind": -1,
+      "settings": {
+        "Авто-стоп у цели": true
+      }
+    },
+    "DiscordRPC": {
+      "enabled": true,
+      "bind": -1,
+      "settings": {
+        "Показывать ник": true,
+        "Показывать сервер": true,
+        "Голова скина": true
+      }
+    },
+    "OnlineSync": {
+      "enabled": true,
+      "bind": -1,
+      "settings": {}
+    },
+    "Собака": {
+      "enabled": false,
+      "bind": -1,
+      "settings": {
+        "Размер": 1.0
+      }
+    },
+    "Кот": {
+      "enabled": false,
+      "bind": -1,
+      "settings": {
+        "Размер": 1.0
+      }
+    },
+    "Дракон": {
+      "enabled": false,
+      "bind": -1,
+      "settings": {
+        "Размер": 1.0
+      }
+    },
+    "Ангел": {
+      "enabled": false,
+      "bind": -1,
+      "settings": {
+        "Размер": 1.0
+      }
+    },
+    "Демон": {
+      "enabled": false,
+      "bind": -1,
+      "settings": {
+        "Размер": 1.0
+      }
+    },
+    "Дух": {
+      "enabled": false,
+      "bind": -1,
+      "settings": {
+        "Размер": 1.0
+      }
+    },
+    "Медведь": {
+      "enabled": false,
+      "bind": -1,
+      "settings": {
+        "Размер": 1.0
+      }
+    },
+    "Demon Head": {
+      "enabled": false,
+      "bind": -1,
+      "settings": {}
+    },
+    "Demon Wings": {
+      "enabled": true,
+      "bind": -1,
+      "settings": {}
+    },
+    "Angel Halo": {
+      "enabled": true,
+      "bind": -1,
+      "settings": {}
+    },
+    "Angel Wings": {
+      "enabled": false,
+      "bind": -1,
+      "settings": {}
+    },
+    "Dragon Head": {
+      "enabled": false,
+      "bind": -1,
+      "settings": {}
+    },
+    "Dragon Wings": {
+      "enabled": false,
+      "bind": -1,
+      "settings": {}
+    }
+  },
+  "hud": {
+    "Watermark": {
+      "x": 448,
+      "y": 114
+    },
+    "Keystrokes": {
+      "x": 146,
+      "y": 84
+    },
+    "Coordinates": {
+      "x": 2,
+      "y": 24
+    },
+    "Armor": {
+      "x": 599,
+      "y": 268
+    },
+    "Potions": {
+      "x": 236,
+      "y": 116
+    },
+    "StaffList": {
+      "x": 60,
+      "y": 160
+    },
+    "Music": {
+      "x": 669,
+      "y": 101
+    },
+    "TargetHUD": {
+      "x": 224,
+      "y": 258
+    }
+  },
+  "likedTracks": []
+}

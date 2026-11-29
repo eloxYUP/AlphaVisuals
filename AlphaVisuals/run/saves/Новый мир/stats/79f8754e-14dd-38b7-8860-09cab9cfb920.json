@@ -1,0 +1,28 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:arrow": 2
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 1344,
+      "minecraft:time_since_rest": 12000,
+      "minecraft:walk_one_cm": 3289,
+      "minecraft:total_world_time": 12000,
+      "minecraft:fly_one_cm": 11750,
+      "minecraft:mob_kills": 1,
+      "minecraft:crouch_one_cm": 23,
+      "minecraft:sneak_time": 12,
+      "minecraft:play_time": 12000,
+      "minecraft:damage_dealt": 554,
+      "minecraft:jump": 86,
+      "minecraft:time_since_death": 12000
+    },
+    "minecraft:used": {
+      "minecraft:grass_block": 1
+    },
+    "minecraft:killed": {
+      "minecraft:skeleton": 1
+    }
+  },
+  "DataVersion": 4671
+}

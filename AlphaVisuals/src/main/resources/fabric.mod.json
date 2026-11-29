@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "alphavisuals",
+  "version": "${version}",
+  "name": "AlphaVisuals",
+  "description": "Custom GUI & HUD Visuals for Minecraft 1.21.11",
+  "authors": [
+    "You"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "ru.alphavisuals.AlphaVisualsClient"
+    ]
+  },
+  "mixins": [
+    "alphavisuals.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

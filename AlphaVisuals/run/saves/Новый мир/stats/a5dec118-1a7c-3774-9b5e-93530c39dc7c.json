@@ -1,0 +1,25 @@
+{
+  "stats": {
+    "minecraft:killed": {
+      "minecraft:slime": 1,
+      "minecraft:skeleton": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:arrow": 2,
+      "minecraft:bone": 1
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 2539,
+      "minecraft:time_since_rest": 72000,
+      "minecraft:walk_one_cm": 1918,
+      "minecraft:total_world_time": 72015,
+      "minecraft:fly_one_cm": 26237,
+      "minecraft:mob_kills": 2,
+      "minecraft:play_time": 72000,
+      "minecraft:damage_dealt": 310,
+      "minecraft:jump": 116,
+      "minecraft:time_since_death": 72000
+    }
+  },
+  "DataVersion": 4671
+}

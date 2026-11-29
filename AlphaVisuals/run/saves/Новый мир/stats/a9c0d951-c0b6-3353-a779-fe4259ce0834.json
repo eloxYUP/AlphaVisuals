@@ -1,0 +1,24 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 949,
+      "minecraft:time_since_rest": 2159,
+      "minecraft:walk_one_cm": 404,
+      "minecraft:total_world_time": 2159,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 11333,
+      "minecraft:mob_kills": 1,
+      "minecraft:play_time": 2159,
+      "minecraft:damage_dealt": 160,
+      "minecraft:jump": 47,
+      "minecraft:time_since_death": 2159
+    },
+    "minecraft:killed": {
+      "minecraft:slime": 1
+    },
+    "minecraft:used": {
+      "minecraft:enchanted_golden_apple": 1
+    }
+  },
+  "DataVersion": 4671
+}

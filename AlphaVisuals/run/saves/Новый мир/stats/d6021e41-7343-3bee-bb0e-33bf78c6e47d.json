@@ -1,0 +1,33 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:slime_ball": 1,
+      "minecraft:gunpowder": 5,
+      "minecraft:rotten_flesh": 3
+    },
+    "minecraft:used": {
+      "minecraft:netherite_sword": 19,
+      "minecraft:golden_helmet": 1,
+      "minecraft:potion": 1
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 2061,
+      "minecraft:time_since_rest": 6223,
+      "minecraft:walk_one_cm": 1492,
+      "minecraft:total_world_time": 6223,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 20519,
+      "minecraft:mob_kills": 9,
+      "minecraft:play_time": 6223,
+      "minecraft:damage_dealt": 1290,
+      "minecraft:jump": 75,
+      "minecraft:time_since_death": 6223
+    },
+    "minecraft:killed": {
+      "minecraft:zombie": 2,
+      "minecraft:slime": 3,
+      "minecraft:creeper": 4
+    }
+  },
+  "DataVersion": 4671
+}

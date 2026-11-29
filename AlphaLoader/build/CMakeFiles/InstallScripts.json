@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/AlphaLoader/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

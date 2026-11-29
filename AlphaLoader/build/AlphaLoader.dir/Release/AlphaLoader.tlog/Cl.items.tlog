@@ -1,0 +1,7 @@
+C:\AlphaLoader\src\main.cpp;C:\AlphaLoader\build\AlphaLoader.dir\Release\main.obj
+C:\AlphaLoader\build\_deps\imgui-src\imgui.cpp;C:\AlphaLoader\build\AlphaLoader.dir\Release\imgui.obj
+C:\AlphaLoader\build\_deps\imgui-src\imgui_draw.cpp;C:\AlphaLoader\build\AlphaLoader.dir\Release\imgui_draw.obj
+C:\AlphaLoader\build\_deps\imgui-src\imgui_tables.cpp;C:\AlphaLoader\build\AlphaLoader.dir\Release\imgui_tables.obj
+C:\AlphaLoader\build\_deps\imgui-src\imgui_widgets.cpp;C:\AlphaLoader\build\AlphaLoader.dir\Release\imgui_widgets.obj
+C:\AlphaLoader\build\_deps\imgui-src\backends\imgui_impl_win32.cpp;C:\AlphaLoader\build\AlphaLoader.dir\Release\imgui_impl_win32.obj
+C:\AlphaLoader\build\_deps\imgui-src\backends\imgui_impl_dx11.cpp;C:\AlphaLoader\build\AlphaLoader.dir\Release\imgui_impl_dx11.obj

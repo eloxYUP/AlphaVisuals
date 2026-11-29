@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/AlphaLoader/build/_deps/imgui-subbuild/CMakeFiles/imgui-populate"
+		},
+		{
+			"file" : "C:/AlphaLoader/build/_deps/imgui-subbuild/CMakeFiles/0dd27b082e5056a93782601d1eed931b/imgui-populate.rule"
+		},
+		{
+			"file" : "C:/AlphaLoader/build/_deps/imgui-subbuild/CMakeFiles/d4ba1a89a221cdb807fa841e1bd72970/imgui-populate-complete.rule"
+		},
+		{
+			"file" : "C:/AlphaLoader/build/_deps/imgui-subbuild/CMakeFiles/a4deb01b9af20ca2785af03eb946a977/imgui-populate-build.rule"
+		},
+		{
+			"file" : "C:/AlphaLoader/build/_deps/imgui-subbuild/CMakeFiles/a4deb01b9af20ca2785af03eb946a977/imgui-populate-configure.rule"
+		},
+		{
+			"file" : "C:/AlphaLoader/build/_deps/imgui-subbuild/CMakeFiles/a4deb01b9af20ca2785af03eb946a977/imgui-populate-download.rule"
+		},
+		{
+			"file" : "C:/AlphaLoader/build/_deps/imgui-subbuild/CMakeFiles/a4deb01b9af20ca2785af03eb946a977/imgui-populate-install.rule"
+		},
+		{
+			"file" : "C:/AlphaLoader/build/_deps/imgui-subbuild/CMakeFiles/a4deb01b9af20ca2785af03eb946a977/imgui-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/AlphaLoader/build/_deps/imgui-subbuild/CMakeFiles/a4deb01b9af20ca2785af03eb946a977/imgui-populate-patch.rule"
+		},
+		{
+			"file" : "C:/AlphaLoader/build/_deps/imgui-subbuild/CMakeFiles/a4deb01b9af20ca2785af03eb946a977/imgui-populate-test.rule"
+		},
+		{
+			"file" : "C:/AlphaLoader/build/_deps/imgui-subbuild/CMakeFiles/a4deb01b9af20ca2785af03eb946a977/imgui-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"imgui-populate"
+		],
+		"name" : "imgui-populate"
+	}
+}

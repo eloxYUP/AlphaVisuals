@@ -1,0 +1,21 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 498,
+      "minecraft:time_since_rest": 6000,
+      "minecraft:walk_one_cm": 1904,
+      "minecraft:total_world_time": 6000,
+      "minecraft:fly_one_cm": 4040,
+      "minecraft:damage_taken": 163,
+      "minecraft:play_time": 6000,
+      "minecraft:damage_dealt": 115,
+      "minecraft:jump": 21,
+      "minecraft:time_since_death": 6000
+    },
+    "minecraft:used": {
+      "minecraft:iron_leggings": 1,
+      "minecraft:potion": 1
+    }
+  },
+  "DataVersion": 4671
+}

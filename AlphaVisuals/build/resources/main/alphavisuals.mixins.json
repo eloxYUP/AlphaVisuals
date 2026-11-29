@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "ru.alphavisuals.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MixinHeldItemRenderer",
+    "MixinLivingEntity",
+    "MixinAtmosphericFogModifier",
+    "MixinSimpleOption",
+    "MixinGameRenderer"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
